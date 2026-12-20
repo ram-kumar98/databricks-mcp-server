@@ -1,0 +1,5 @@
+fastmcp>=4,<5
+databricks-sql-connector
+sqlglot
+python-dotenv
+uvicorn
